@@ -9,8 +9,7 @@ export enum Stage {
 }
 
 /**
- * ViewType enum for navigation and application state.
- * Required by Sidebar.tsx and ChatView.tsx.
+ * Added ViewType enum for navigation between AI features
  */
 export enum ViewType {
   CHAT = 'CHAT',
@@ -20,8 +19,7 @@ export enum ViewType {
 }
 
 /**
- * Message interface for the AI chat components.
- * Required by ChatView.tsx.
+ * Added Message interface for chat history and state management
  */
 export interface Message {
   id: string;
@@ -32,8 +30,7 @@ export interface Message {
 }
 
 /**
- * GeneratedImage interface for image history.
- * Required by ImageGenView.tsx.
+ * Added GeneratedImage interface for tracking generation history
  */
 export interface GeneratedImage {
   id: string;
